@@ -15,7 +15,7 @@ if 'brandrow' not in css_content:
     with open('article.css', 'a', encoding='utf-8') as f:
         f.write(css_additions)
 
-header_html = """<header><div class="wrap"><div class="brandrow"><p class="brand-note">Curating India’s everyday rituals for the world.</p><a class="logo" href="index.html">GOLDBEES<span>Exports &amp; Imports</span></a><p class="brand-note right">Responsible sourcing.<br>Beautifully delivered.</p></div><nav><a class="menu" href="#">☰</a><a href="about.html">About</a><a href="collections.html">What we do</a><a href="why.html">Why Goldbees</a><a href="journal.html">Trade Journal</a><a href="contact.html">Contact</a><a class="enquire" href="contact.html">Buyer enquiry</a></nav></div></header>"""
+header_html = """<header><div class="wrap"><div class="brandrow"><p class="brand-note">Curating India’s everyday rituals for the world.</p><a class="logo" href="index.html">GOLDBEES<span>Exports &amp; Imports</span></a><p class="brand-note right">Responsible sourcing.<br>Delivered with trust.</p></div><nav><a class="menu" href="#">☰</a><a href="about.html">About</a><a href="collections.html">What we do</a><a href="why.html">Why Goldbees</a><a href="journal.html">Trade Journal</a><a href="contact.html">Contact</a><a class="enquire" href="contact.html">Buyer enquiry</a></nav></div></header>"""
 
 for file in ['journal.html', 'article.html']:
     with open(file, 'r', encoding='utf-8') as f:
