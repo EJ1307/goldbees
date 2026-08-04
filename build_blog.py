@@ -98,7 +98,7 @@ def human_date(iso):
 
 
 HEADER = """<div class="top"><div class="wrap">GOLDBEES TRADE JOURNAL · INDIA → THE WORLD</div></div>
-<header><div class="wrap"><div class="brandrow"><p class="brand-note">Curating India’s everyday rituals for the world.</p><a class="logo" href="../index.html">GOLDBEES<span>Exports &amp; Imports</span></a><p class="brand-note right">Responsible sourcing.<br>Delivered with trust.</p></div><nav><a class="menu" href="#">☰</a><a href="../about.html">About</a><a href="../collections.html">What we do</a><a href="../why.html">Why Goldbees</a><a href="../journal.html">Trade Journal</a><a href="../contact.html">Contact</a><a class="enquire" href="../contact.html">Buyer enquiry</a></nav></div></header>"""
+<header><div class="wrap"><div class="brandrow"><p class="brand-note">Curating India’s everyday rituals for the world.</p><a class="logo" href="../index.html"><img src="../golbees_logo.png" alt="Goldbees Global Exports"></a><p class="brand-note right">Responsible sourcing.<br>Delivered with trust.</p></div><nav><a class="menu" href="#">☰</a><a href="../about.html">About</a><a href="../collections.html">What we do</a><a href="../why.html">Why Goldbees</a><a href="../journal.html">Trade Journal</a><a href="../contact.html">Contact</a><a class="enquire" href="../contact.html">Buyer enquiry</a></nav></div></header>"""
 
 FOOTER = """<footer><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><span><strong>GOLDBEES</strong> — Exports &amp; Imports</span><span style="display:flex;gap:20px"><a href="../about.html">About</a><a href="../collections.html">What we do</a><a href="../contact.html">Contact</a></span><span>© 2026 Goldbees</span></div></footer>"""
 
